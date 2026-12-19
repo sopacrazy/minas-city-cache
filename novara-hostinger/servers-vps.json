@@ -8,7 +8,7 @@
     "name": "Nova Era City",
     "key": "minas-city",
     "online": "0",
-    "maxonline": "1000",
+    "maxonline": "30",
     "url": "",
     "x2": false,
     "x2cordx": 0.0,
